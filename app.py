@@ -1,22 +1,11 @@
 """전시 관람객 예측 및 운영 지원 CLI 프로그램."""
 from pathlib import Path
 import joblib
+from recommendation import recommend
 from comparison import compare
 from prediction import get_conditions, show_prediction
 
 BASE = Path(__file__).resolve().parent
-
-
-def recommend(count):
-    print('\n[전시 운영 방식 추천]')
-    if count < 500:
-        print('소규모 예상: 기본 안내 인력 유지, 홍보 및 관람객 유치 검토')
-    elif count < 1000:
-        print('중간 규모 예상: 혼잡 시간대 안내 인력 보강, 입장 대기 동선 점검')
-    else:
-        print('대규모 예상: 시간대별 입장 관리, 대기 공간 및 추가 안내 인력 검토')
-    print('500명·1000명은 시연용 기준이며 실제 수용 인원이나 안전 기준이 아닙니다.')
-    print('실제 운영은 공간 수용 인원, 시간대별 혼잡도, 시설 안전 규정을 별도로 확인하세요.')
 
 
 def main():
