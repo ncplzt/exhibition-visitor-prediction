@@ -1,0 +1,4 @@
+﻿모델,2024 검증 R²,설정
+릿지회귀,0.8629760730692942,{'model__alpha': 100}
+그래디언트 부스팅,0.7764890277296721,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__n_estimators': 200}"
+랜덤포레스트,0.73693078247779,"{'model__max_depth': 5, 'model__min_samples_leaf': 3, 'model__n_estimators': 100}"
